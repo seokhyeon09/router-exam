@@ -1,0 +1,37 @@
+.home-slider{
+    height: 60rem;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+.home-slider .txt-wrap{
+    position: absolute;
+    top:50%;
+    transform: translate(-50%, 100%);
+    left: 50%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: rgba(0,0,0,0.75);
+    color: rgb(224, 224, 224);
+    width: 30rem;
+    height: 10rem;
+    
+    transition: all .7s;
+}
+.home-slider .swiper-slide.swiper-slide-active .txt-wrap{
+    left: 50%; 
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+.home-slider .txt-wrap h4{
+    font-size: 4rem;
+}
+.home-slider .txt-wrap p{
+    font-size: 1.5rem;
+    color: #979797;
+}
