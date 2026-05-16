@@ -9,6 +9,7 @@ import Board from './pages/Board'
 import BoardDetail from './pages/BoardDetail'
 import Header from './components/Header'
 import Footer from './components/Footer'
+import Todo from './pages/Todo'
 
 
 function App() {
@@ -21,6 +22,7 @@ function App() {
         <Route path='/about' element={<About/>}/>
         <Route path='/about/:id' element={<AboutDetail/>}/>
         <Route path='/company' element={<Company/>}/>
+        <Route path='/todo' element={<Todo />} />
         <Route path='*' element={<NotFound/>}/>
         <Route path='/board' element={<Board/>}/>
         <Route path='/board/:id' element={<BoardDetail/>}/>

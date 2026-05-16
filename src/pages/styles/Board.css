@@ -1,30 +1,70 @@
-.Board-section .card-list{
+/* 전체 섹션 중앙 정렬 및 여백 설정 */
+.Board-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* 대제목 스타일 */
+.Board-section .board-title {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+/* 카드 리스트: 4개씩 배치 및 마지막 요소 중앙 정렬 */
+.Board-section .card-list {
     display: flex;
-    gap: 24px;
+    gap: 20px;
     flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
 }
-.Board-section .card{
-    padding: 12px;
-    border-radius: 12px;
-    border: 1px solid #d4d3d3;
-    
-    box-shadow: 0 4px 12px rgba(0,0,0,0.125);
-    transition: all .3s;
+
+/* 개별 카드 스타일 */
+.Board-section .card {
+    /* 기존 border, box-shadow 제거하고 배경색 적용 */
+    background-color: slateblue; /* 사진과 유사한 보라색 */
+    color: white;
+    padding: 40px 20px;
+    /* 4개가 한 줄에 들어가도록 width 계산 (gap 20px 고려) */
+    width: calc(25% - 15px);
+    min-width: 240px; /* 화면이 좁아질 때 최소 너비 */
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: transform .3s;
 }
-.Board-section .card:hover{
-    transform: scale(1.2);
+
+/* 마우스 오버 시 애니메이션 (기존 크기 확대보다 조금 부드럽게 조정) */
+.Board-section .card:hover {
+    transform: translateY(-10px);
 }
-.Board-section .card h4{
-    display: inline-block;
+
+/* 카드 상단 번호 */
+.Board-section .card .card-id {
+    font-size: 1.5rem;
+    font-weight: 300;
     margin-bottom: 12px;
-    position: relative;
-    width: 100%;
 }
-.Board-section .card h4::after{
-    display: block;
-    content: "";
-    position: absolute;
-    width: 100%;
-    background-color: slateblue;
-    height: .1rem;
+
+/* 카드 제목 */
+.Board-section .card h4 {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin: 0 0 12px 0;
+    word-break: keep-all;
+}
+
+/* 카드 내용 */
+.Board-section .card p {
+    font-size: 0.85rem;
+    margin: 0;
+    line-height: 1.4;
+    color: #e2dcfc; /* 내용 텍스트는 약간 연한 색으로 처리 */
 }
